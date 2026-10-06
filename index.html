@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Robô Matemático</title>
+
+    <link rel="stylesheet" href="inicio.css">
+
+</head>
+
+
+<body>
+
+    <main class="pagina-inicial">
+
+        <!-- Título do jogo -->
+        <h1>🤖 Robô Matemático</h1>
+
+
+        <!-- Imagem do robô -->
+        <img
+            src="assets/robo.png"
+            alt="Robô Matemático"
+            class="imagem-robo"
+        >
+
+
+        <!-- Apresentação -->
+        <h2>Aprende Matemática com diversão!</h2>
+
+        <p class="introducao">
+            Controla o robô pelo tabuleiro e encontra
+            o resultado correto das operações matemáticas.
+        </p>
+
+
+        <!-- Instruções -->
+        <section class="instrucoes">
+
+            <h3>🎮 Como jogar?</h3>
+
+            <ul>
+
+                <li>
+                    Usa as <strong>setas do teclado</strong>
+                    para mover o robô.
+                </li>
+
+                <li>
+                    Encontra o <strong>número correto</strong>
+                    para responder à pergunta.
+                </li>
+
+                <li>
+                    Carrega em <strong>Enter</strong> ou
+                    <strong>Espaço</strong> para confirmar.
+                </li>
+
+                <li>
+                    Faz <strong>5 respostas certas seguidas</strong>
+                    para aumentar de nível.
+                </li>
+
+                <li>
+                    Faz <strong>5 respostas erradas seguidas</strong>
+                    para diminuir de nível.
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Entrada do jogador -->
+        <section class="entrada-jogador">
+
+            <label for="nome">
+                Nome de utilizador
+            </label>
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Escreve o teu nome"
+                autocomplete="off"
+            >
+
+            <button onclick="entrarJogo()">
+                Entrar
+            </button>
+
+        </section>
+
+    </main>
+
+
+<script>
+
+    let utilizadoresAutorizados = {};
+
+    fetch("utilizadores.json")
+        .then(resposta => resposta.json())
+        .then(dados => {
+            utilizadoresAutorizados = dados;
+        })
+        .catch(erro => {
+            console.error("Erro ao carregar utilizadores.json:", erro);
+            alert("Não foi possível carregar a lista de utilizadores.");
+        });
+
+
+    function entrarJogo() {
+
+        let nome = document.getElementById("nome").value.trim().toLowerCase();
+
+        if (nome === "") {
+            alert("Por favor escreve o teu nome.");
+            return;
+        }
+
+        if (!utilizadoresAutorizados.hasOwnProperty(nome)) {
+            alert("Utilizador não encontrado. Verifica o teu nome de utilizador.");
+            return;
+        }
+
+        localStorage.setItem("jogador", nome);
+
+        window.location.href = "jogo.html";
+    }
+
+</script>
+
+</body>
+
+</html>

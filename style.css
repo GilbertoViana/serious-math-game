@@ -1,0 +1,153 @@
+/* ==========================================
+   CONFIGURAÇÕES GERAIS
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    margin: 0;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #74b9ff,
+        #a29bfe,
+        #81ecec
+    );
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2vh;
+
+    color: #2d3436;
+}
+
+
+/* ==========================================
+   TÍTULO
+   ========================================== */
+
+h1 {
+    margin: 0;
+    font-size: clamp(20px, 4vh, 34px);
+    color: #2c3e50;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ==========================================
+   PERGUNTA
+   ========================================== */
+
+#question {
+    display: inline-block;
+    font-size: clamp(16px, 3vh, 22px);
+    font-weight: bold;
+    padding: 1vh 20px;
+
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    color: #2980b9;
+}
+
+
+/* ==========================================
+   FEEDBACK (certo / errado)
+   ========================================== */
+
+#feedback {
+    font-size: clamp(14px, 2.5vh, 18px);
+    font-weight: bold;
+    height: 3vh;
+    transition: 0.2s;
+}
+
+
+/* ==========================================
+   TABULEIRO DO JOGO
+   ========================================== */
+
+#game {
+    display: grid;
+    grid-template-columns: repeat(7, min(9vh, 11vw));
+    grid-template-rows: repeat(7, min(9vh, 11vw));
+    gap: 0.7vh;
+    justify-content: center;
+
+    width: fit-content;
+    padding: 1.5vh;
+
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.20);
+}
+
+
+/* ==========================================
+   CÉLULAS
+   ========================================== */
+
+.cell {
+    background: white;
+    border: 2px solid #dfe6e9;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: clamp(12px, 2.2vh, 20px);
+    font-weight: bold;
+    color: #2c3e50;
+
+    transition: 0.15s;
+}
+
+.cell.current {
+    border-color: #2980b9;
+    background: #eaf6ff;
+    box-shadow: 0 0 0 4px rgba(41, 128, 185, 0.25);
+    transform: scale(1.05);
+}
+
+
+/* ==========================================
+   IMAGEM DO ROBÔ (dentro do tabuleiro)
+   ========================================== */
+
+.robot-img {
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.25));
+}
+
+
+/* ==========================================
+   INFO (nível, pontos, etc.)
+   ========================================== */
+
+#info {
+    font-size: clamp(14px, 2.5vh, 18px);
+    font-weight: bold;
+
+    display: inline-block;
+    padding: 0.8vh 20px;
+
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    color: #2c3e50;
+}

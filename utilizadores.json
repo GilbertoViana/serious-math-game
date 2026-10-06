@@ -1,0 +1,17 @@
+{
+    "ana": {
+        "nivel": 2,
+        "streak": 0,
+        "failStreak": 1
+    },
+    "joao": {
+        "nivel": 1,
+        "streak": 0,
+        "failStreak": 0
+    },
+    "maria": {
+        "nivel": 1,
+        "streak": 0,
+        "failStreak": 0
+    }
+}

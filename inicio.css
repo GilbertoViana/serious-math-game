@@ -1,0 +1,454 @@
+/* ==========================================
+   CONFIGURAÇÕES GERAIS
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    text-align: center;
+
+    /*
+     * Fundo colorido da página.
+     */
+    background: linear-gradient(
+        135deg,
+        #74b9ff,
+        #a29bfe,
+        #81ecec
+    );
+
+    /*
+     * Ocupa pelo menos toda a altura
+     * da janela do navegador.
+     */
+    min-height: 100vh;
+
+    color: #2d3436;
+
+}
+
+
+/* ==========================================
+   CAIXA PRINCIPAL
+   ========================================== */
+
+.pagina-inicial {
+
+    /*
+     * Ocupa 90% da largura, mas nunca
+     * ultrapassa 750px.
+     */
+    width: 90%;
+
+    max-width: 750px;
+
+
+    /*
+     * Espaçamento exterior.
+     */
+    margin: 35px auto;
+
+
+    /*
+     * Espaçamento interior.
+     */
+    padding: 35px;
+
+
+    /*
+     * Fundo branco ligeiramente transparente.
+     */
+    background: rgba(255, 255, 255, 0.96);
+
+
+    /*
+     * Cantos arredondados.
+     */
+    border-radius: 25px;
+
+
+    /*
+     * Sombra à volta da caixa.
+     */
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.20);
+
+}
+
+
+/* ==========================================
+   TÍTULO
+   ========================================== */
+
+h1 {
+
+    margin-top: 0;
+
+    margin-bottom: 10px;
+
+    font-size: 42px;
+
+    color: #2c3e50;
+
+}
+
+
+/* ==========================================
+   IMAGEM DO ROBÔ
+   ========================================== */
+
+.imagem-robo {
+
+    /*
+     * Tamanho da imagem.
+     */
+    width: 100px;
+
+    height: 100px;
+
+
+    /*
+     * Mantém a proporção da imagem.
+     */
+    object-fit: contain;
+
+
+    /*
+     * Faz com que a imagem fique
+     * centrada na página.
+     */
+    display: block;
+
+    margin: 10px auto 15px;
+
+}
+
+
+/* ==========================================
+   SUBTÍTULO
+   ========================================== */
+
+h2 {
+
+    margin-top: 5px;
+
+    margin-bottom: 15px;
+
+    font-size: 28px;
+
+    color: #2980b9;
+
+}
+
+
+/* ==========================================
+   TEXTO DE APRESENTAÇÃO
+   ========================================== */
+
+.introducao {
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin: 0 auto 25px;
+
+    max-width: 650px;
+
+}
+
+
+/* ==========================================
+   CAIXA DAS INSTRUÇÕES
+   ========================================== */
+
+.instrucoes {
+
+    /*
+     * Limita a largura da caixa.
+     */
+    max-width: 600px;
+
+    margin: 0 auto 30px;
+
+    padding: 25px;
+
+
+    /*
+     * Cor de fundo da caixa.
+     */
+    background: #eaf6ff;
+
+
+    /*
+     * Borda azul.
+     */
+    border: 3px solid #74b9ff;
+
+
+    /*
+     * Cantos arredondados.
+     */
+    border-radius: 18px;
+
+
+    /*
+     * O texto dos tópicos fica
+     * alinhado à esquerda.
+     */
+    text-align: left;
+
+}
+
+
+/* ==========================================
+   TÍTULO DAS INSTRUÇÕES
+   ========================================== */
+
+.instrucoes h3 {
+
+    margin-top: 0;
+
+    margin-bottom: 20px;
+
+    text-align: center;
+
+    font-size: 24px;
+
+    color: #2980b9;
+
+}
+
+
+/* ==========================================
+   LISTA DE INSTRUÇÕES
+   ========================================== */
+
+.instrucoes ul {
+
+    /*
+     * Retira margens desnecessárias.
+     */
+    margin: 0;
+
+
+    /*
+     * Cria espaço entre os pontos
+     * e o texto.
+     */
+    padding-left: 30px;
+
+}
+
+
+.instrucoes li {
+
+    margin-bottom: 12px;
+
+    font-size: 17px;
+
+    line-height: 1.4;
+
+}
+
+
+.instrucoes li:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* ==========================================
+   ÁREA DO NOME
+   ========================================== */
+
+.entrada-jogador {
+
+    max-width: 400px;
+
+    margin: 0 auto;
+
+}
+
+
+/* ==========================================
+   TEXTO "NOME DE UTILIZADOR"
+   ========================================== */
+
+.entrada-jogador label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+    color: #2c3e50;
+
+}
+
+
+/* ==========================================
+   CAMPO DO NOME
+   ========================================== */
+
+.entrada-jogador input {
+
+    width: 100%;
+
+    padding: 13px 15px;
+
+    margin-bottom: 15px;
+
+
+    border: 2px solid #74b9ff;
+
+    border-radius: 10px;
+
+
+    font-size: 17px;
+
+    text-align: center;
+
+
+    outline: none;
+
+}
+
+
+/*
+ * Quando o jogador clicar no campo.
+ */
+.entrada-jogador input:focus {
+
+    border-color: #2980b9;
+
+    box-shadow:
+        0 0 0 3px rgba(41, 128, 185, 0.20);
+
+}
+
+
+/* ==========================================
+   BOTÃO ENTRAR
+   ========================================== */
+
+.entrada-jogador button {
+
+    width: 100%;
+
+    padding: 14px;
+
+
+    border: none;
+
+    border-radius: 10px;
+
+
+    background: #27ae60;
+
+    color: white;
+
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+
+    cursor: pointer;
+
+
+    transition: 0.2s;
+
+}
+
+
+/*
+ * Efeito quando passamos o rato
+ * por cima do botão.
+ */
+.entrada-jogador button:hover {
+
+    background: #219653;
+
+    transform: scale(1.02);
+
+}
+
+
+/*
+ * Efeito quando carregamos no botão.
+ */
+.entrada-jogador button:active {
+
+    transform: scale(0.98);
+
+}
+
+
+/* ==========================================
+   ECRÃS MAIS PEQUENOS
+   ========================================== */
+
+@media (max-width: 600px) {
+
+
+    .pagina-inicial {
+
+        width: 94%;
+
+        margin: 20px auto;
+
+        padding: 25px 18px;
+
+    }
+
+
+    h1 {
+
+        font-size: 32px;
+
+    }
+
+
+    h2 {
+
+        font-size: 23px;
+
+    }
+
+
+    .imagem-robo {
+
+        width: 140px;
+
+        height: 140px;
+
+    }
+
+
+    .instrucoes {
+
+        padding: 20px 15px;
+
+    }
+
+
+    .instrucoes li {
+
+        font-size: 16px;
+
+    }
+
+}
