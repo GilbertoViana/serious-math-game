@@ -13,5 +13,10 @@
         "nivel": 1,
         "streak": 0,
         "failStreak": 0
+    },
+    "gil": {
+        "nivel": 1,
+        "streak": 0,
+        "failStreak": 0
     }
 }
